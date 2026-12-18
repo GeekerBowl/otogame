@@ -35,9 +35,18 @@ Android 8.0
 ## 如何安装游戏？
 
 1. 下载 **`makaijinDX-intl-unsigned.ipa`** , 并使用自签名方式安装到设备中。 
-2. 下载 **数据包** 中的 **`ICF`** 、 **`A000.pak`** 、 **`Movie.pak(可选)`** 
+2. 下载 **数据包** 中的 **`amfs`** 、 **`A000.pak`** 、 **`Movie.pak(可选)`** 
 3. 先启动一次游戏，看到报错后关闭游戏。
-4. 使用iTunes将上述数据包文件传到App的文档文件夹中。(Movie.pak为BGA，文件体积比较大，如设备空间不足可不安装此文件。ICF1、ICF2文件放入文档中的vfs文件夹下的amfs文件夹中。)
+4. 使用iTunes将上述数据包文件传到App的文档文件夹中。(Movie.pak为BGA，文件体积比较大，如设备空间不足可不安装此文件。amfs文件夹直接覆盖vfs同名文件夹。)
+
+> [!NOTE] 文件结构如下
+> <picture>
+  <source media="(max-width: 400px)"
+          srcset="/root/assets/tree.png">
+  <img src="/root/assets/tree.png"
+       alt="link1">
+</picture>
+
 5. 将获得的授权密钥填入App文档文件夹中的 **`MaiLinkAuth.json`** 中。
 6. 重启游戏
 
