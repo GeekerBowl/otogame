@@ -82,7 +82,7 @@ RAM低于6GB的设备在游玩时可能会遇到内存占用过高的情况，�
 </br>
 
 > [!NOTE] Premium版
-> 如需数据更新功能请到Credit商店兑换Premium版激活码
+> 如需数据更新功能请到Credit商店兑换Premium版激活码</br>
 > 账号注册需满30天</br>
 > 6,000 Credit</br>
 > 有效期1年</br>
@@ -98,7 +98,7 @@ RAM低于6GB的设备在游玩时可能会遇到内存占用过高的情况，�
 1. 下载 **`makaijinDX-SDEZ-x.xx.xx-unsigned.ipa`** , 并使用自签名方式安装到设备中。
 > [!NOTE]
 > Premium版请下载安装 **`makaijinDX-Premium-x.x.x-rx-unsigned.ipa`** 
-2. 下载 **数据包** 中的 **`vfs`** 、 **`A000.pak`** 、 **`Movie.pak(可选)`** 
+2. 下载 **数据包** 中的 **`amfs`** 、 **`A000.pak`** 、 **`Movie.pak(可选)`** 
 3. 先启动一次游戏，然后关闭App。
 4. 使用iTunes的文件共享功能将上述数据包文件传到App的文档文件夹中。(Movie.pak为BGA，文件体积比较大，如设备空间不足可不安装此文件。amfs文件夹直接覆盖同名文件夹。)
 5. 将你的option数据包传入App共享文档中的option文件夹下，例如:N011等(游戏读取官方字母开头，请勿使用A开头)
